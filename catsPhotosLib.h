@@ -104,7 +104,7 @@ void aCatAccidentallyEntersABadPlace(){
     /|______
    / |      |
   | .| ∧_∧ |
-  | o|(´･ω･`)  oh this is Iran Shit
+  | o|(´･ω･`)  oh this is Hypocrites
   | /|と   Ｕ|
   |/ |(   )Ｊ|
       ￣￣￣￣
